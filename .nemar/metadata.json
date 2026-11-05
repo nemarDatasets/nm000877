@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "identifier": "https://ror.org/03v76x132",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kelley, Megan": {},
+    "Tiede, Mark": {
+      "orcid": "0000-0002-6118-0776"
+    },
+    "Zhang, Xian": {},
+    "Noah, J. Adam": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.rv15dv4j4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121219",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000877",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000877",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.02 GB (285 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public fNIRS data release on spatiotemporal processing of real faces. Twenty-one participants took part in a face-viewing task with simultaneous fNIRS, EEG and eye-tracking in the original study, which investigated how visual sensing behavior relates to neural activity. This copy contains 318 hemoglobin (HbO/HbR) recordings, about 15.3 hours in total, acquired with a Shimadzu LABNIRS continuous-wave system.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) at three wavelengths (780, 805, 830 nm) while participants performed a face-viewing task. Simultaneous EEG and eye-tracking were acquired in the original study. Hemoglobin concentration changes are reported in mM·cm and were converted to SNIRF 1.1 without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "visual sensing"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
+  "source_hash": "2c94d39e85be898963880d4968447809cfb259c47f4ac44feb6f528c1adaab0d"
+}
