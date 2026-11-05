@@ -73,3 +73,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - session ses-H = visit with a human partner, ses-R = visit with a robot partner; acq-c1..c4 = conditions NF, LF, SF, XF (README).
 - channels: no source/detector pairs in the files (channel k = k-th triplet); MNI channel locations of the release are not converted.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dryad_10.5061_dryad.rv15dv4j4/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 244 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 233 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 244 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 4 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.neuroimage.2025.121219
