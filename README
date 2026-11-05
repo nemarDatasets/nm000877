@@ -1,0 +1,75 @@
+# Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Real faces elicit both unique patterns of visual sensing behavior and of neural activity. To investigate the relationship between these phenomena, twenty participants underwent simultaneous acquisition of functional near infrared spectroscopy (fNIRS), electroencephalography (EEG), and eye-tracking [...]
+
+## Source
+
+- Repository: dryad (dryad:10.5061/dryad.rv15dv4j4)
+- Dataset DOI: https://doi.org/10.5061/dryad.rv15dv4j4
+- URL: https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4
+- Creators (repository metadata): Hirsch, Joy; Kelley, Megan; Tiede, Mark; Zhang, Xian; Noah, J. Adam
+- Publication year: 2025
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.1016/j.neuroimage.2025.121219 (Spatiotemporal processing of real faces is modified by visual sensing) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 318 of 318 selected (table files in the release); subjects: 21; total duration: 15.338 h.
+- fNIRS recording files found by the census, by format: {'table': 318}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 418}. They stay available from the source repository.
+- Tasks (BIDS task labels): faceviewing.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 42612, 'NIRSCWHBR': 42612}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 21 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited using publicly posted flyers, internet postings, and word"
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited using publicly posted flyers, internet postings, and word"
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited using publicly posted flyers, internet postings, and word"
+- Census value, population: clinical: asd (source: dataset title / description / README text).
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices of each column are the transmitter/receiver pairs stated by the release; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 318 of 318 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: hemoglobin values are in mM.cm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://europepmc.org/article/PMC/PMC13183561)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf); source/detector of each column as stated by the release (dataset config).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Channel layout | 405 cols: col1 time s, col2 trigger, col3 all-zero (undocumented), cols 4-405... | R6/logs/fb-facts-fl-dryad2.log (R6/facts/fl/jobs/dryad_cols.py) | all-zero cols (0-based): [2]; offset 3: median corr(O,R)=-0.65/-0.86/-0.61; offset 2 (README literal): corr(O,R)=+0.39/+0.15/+0.39 | derived-from-data |
+| Channel kinds | per channel HbO, HbR, HbT (README order) | Dryad README (data.tgz) | Column 3 is the oxyhemoglobin concentration of ch1. Column 4 is the de-oxyhemoglo... | stated |
+| Sampling frequency (Hz) | from column 1 (time, s) | README.md | Column 1 is time in seconds. ... Data were collected with a 6msec sample time per channel. | stated |
+| Device | Shimadzu LABNIRS | README.md line 112 | fNIRS Data were collected via a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan) | stated |
+| Hemoglobin unit | mM*cm | https://europepmc.org/article/PMC/PMC13183561 | (LABNIRS ...) changes in OxyHb and deoxy-Hb concentrations were calculated in arbitrary units (mM⋅cm) (Noah et al., 2015) | software-convention |
+| Wavelengths (nm) | 780, 805, 830 | Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf | Shimadzu near-infrared optical brain-function imaging systems use three wavelengths - 780, 805, and 830 nm. | device-spec |
+
+- Flag: Channel layout, Hemoglobin unit, Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.cm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.cm. To get a concentration change, divide by the path length (source-detector distance x DPF): Noah et al. 2015 is the Hirsch lab (this release's lab, New Haven).
+- Channel layout: README places HbO ch1 at column 3; with that offset the HbO/HbR pairs correlate positively and the triplets do not close; shifted by one they anti-correlate as HbO/HbR do. HbT closure only approximate (median R2 0.79-0.85), so the shift is supported but not exact. Supporting convention: the Shimadzu text export starts with 'Time(sec) Task Mark Count' before the oxyHb/deoxyHb/totalHb triplets (h...
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (d) montage / 10-10 names only.
+
+## Events
+
+- 23217 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- Column layout: the README documents 404 columns (time, trigger, 134 x HbO/HbR/HbT) but the files have 405; column 3 is all zero in every file and the HbO/HbR/HbT triplets start at column 4 (derived from the data, see Data provenance); HbT (= HbO + HbR) is not converted.
+- session ses-H = visit with a human partner, ses-R = visit with a robot partner; acq-c1..c4 = conditions NF, LF, SF, XF (README).
+- channels: no source/detector pairs in the files (channel k = k-th triplet); MNI channel locations of the release are not converted.
+

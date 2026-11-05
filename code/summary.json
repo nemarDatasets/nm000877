@@ -1,0 +1,12 @@
+{
+  "id": "dryad_10_5061_dryad_rv15dv4j4",
+  "cid": "dryad:10.5061/dryad.rv15dv4j4",
+  "format": "table",
+  "n_selected": 318,
+  "n_ok": 318,
+  "n_fail": 0,
+  "subjects": 21,
+  "hours": 15.338,
+  "rt_all": true,
+  "converter_commit": "8b032ad8cb"
+}

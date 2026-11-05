@@ -1,0 +1,33 @@
+{
+  "Name": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Hirsch, Joy",
+    "Kelley, Megan",
+    "Tiede, Mark",
+    "Zhang, Xian",
+    "Noah, J. Adam"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.rv15dv4j4",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4",
+    "https://doi.org/10.1016/j.neuroimage.2025.121219"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "8b032ad8cb",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5061/dryad.rv15dv4j4",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219)."
+}
