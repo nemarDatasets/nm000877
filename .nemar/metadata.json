@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
+  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG and eye-tracking data from twenty-one participants viewing real faces, collected to examine how visual sensing behavior relates to neural activity during spatiotemporal face processing. This copy contains the fNIRS recordings (hemoglobin concentration signals) from the faceviewing task, converted to BIDS-NIRS in SNIRF format. The data originate from a public Dryad release and accompany a NeuroImage paper on face processing modified by visual sensing.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Hemoglobin signals (HbO, HbR) are provided in mM·cm. Recordings were converted from released table files to SNIRF without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Hirsch, Joy": {
       "orcid": "0000-0002-1418-6489",
@@ -19,46 +24,6 @@
     "Zhang, Xian": {},
     "Noah, J. Adam": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5061/dryad.rv15dv4j4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1016/j.neuroimage.2025.121219",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000877",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000877",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "1.02 GB (285 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public fNIRS data release on spatiotemporal processing of real faces. Twenty-one participants took part in a face-viewing task with simultaneous fNIRS, EEG and eye-tracking in the original study, which investigated how visual sensing behavior relates to neural activity. This copy contains 318 hemoglobin (HbO/HbR) recordings, about 15.3 hours in total, acquired with a Shimadzu LABNIRS continuous-wave system.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) at three wavelengths (780, 805, 830 nm) while participants performed a face-viewing task. Simultaneous EEG and eye-tracking were acquired in the original study. Hemoglobin concentration changes are reported in mM·cm and were converted to SNIRF 1.1 without filtering or resampling.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -81,5 +46,47 @@
       "term": "hemoglobin"
     }
   ],
-  "source_hash": "2c94d39e85be898963880d4968447809cfb259c47f4ac44feb6f528c1adaab0d"
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.rv15dv4j4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121219",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000877",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000877",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "3.13 GB (288 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tgz",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "e36a616f9052ce968b9b5bf1d9b1c91323eb71ab0a2b0e1c02a29b058e4ec23c"
 }
