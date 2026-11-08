@@ -29,5 +29,8 @@
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219).",
+  "EthicsApprovals": [
+    "All participants provided written consent according to the Yale Institutional Review Board as specified by Protocol # 1501,015,178."
+  ]
 }

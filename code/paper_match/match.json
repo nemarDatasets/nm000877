@@ -1,0 +1,269 @@
+{
+ "nm": "nm000877",
+ "written_utc": "2026-11-08T16:56:35Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000877",
+  "branch": "main",
+  "sha": "0e7dba789c7d42b01b9f853ac288dd0c690e5aaf",
+  "commit_date": "2026-11-05T21:32:24+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 3 files), code/ (conversion code 8b032ad8cb, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:31:07Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1016/j.neuroimage.2025.121219",
+  "title": "Spatiotemporal processing of real faces is modified by visual sensing",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127",
+  "indexed_text": "text/nm000877__0.txt",
+  "kind": "paper",
+  "first_author": "Megan Kelley",
+  "year": 2025,
+  "licence_of_this_copy": "creativecommons.org/licenses/by-nc-nd/4.0/",
+  "plain_text": "text/nm000877.txt",
+  "meta": "text/nm000877.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Dryad record rv15dv4j4 repeats the paper's methods (human/robot face viewing, LABNIRS, Structure Sensor)",
+    "deposit": "ReferencesAndLinks doi:10.5061/dryad.rv15dv4j4 and doi:10.1016/j.neuroimage.2025.121219",
+    "quote": "Data were collected via simultaneous fNIRS, EEG, and eye tracking while individuals viewed either another real human partner’s face or a robot partners face.",
+    "location": "record > description (TechnicalInfo)",
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.rv15dv4j4 [repository record (DataCite / repository API + attached release documents); paper doi:10.5061/dryad.rv15dv4j4; record > description (TechnicalInfo), paragraph 6 of text/nm000877__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "21 participants (n = 20 per partner)",
+    "deposit": "21 sub-* folders, 41 sessions",
+    "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "face viewing with a human and a robot partner",
+    "deposit": "TaskName faceviewing, 318 recordings",
+    "quote": "Participants performed the task with two partners: a real human and a dynamic robot called Maki",
+    "location": "Methods > Human and robot partners",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Human and robot partners, paragraph 11 of text/nm000877__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "Shimadzu LABNIRS, 40 emitter-detector optode pairs, 128 channels (paper) / 134 channels (release README)",
+    "deposit": "8.13 Hz, 134 channels per file",
+    "quote": "Data were collected using a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan) consisting of forty emitter-detector optode pairs.",
+    "location": "Methods > Functional near infrared spectroscopy (fNIRS)",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 of text/nm000877__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Kelley M., Tiede M., Zhang X., Noah J.A., Hirsch J.",
+    "deposit": "Authors: Hirsch, Joy; Kelley, Megan; Tiede, Mark; Zhang, Xian; Noah, J. Adam"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "Shimadzu",
+    "quote": "Data were collected using a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan)",
+    "location": "Methods > Functional near infrared spectroscopy (fNIRS)",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "LABNIRS",
+    "quote": "Data were collected using a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan)",
+    "location": "Methods > Functional near infrared spectroscopy (fNIRS)",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 134,
+    "file": "sub-01/ses-H/nirs/sub-01_ses-H_task-faceviewing_acq-c1_run-1_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 134,
+    "quote": "There are a total of 134 channels.",
+    "location": "record > description (TechnicalInfo)",
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.rv15dv4j4 [repository record (DataCite / repository API + attached release documents); paper doi:10.5061/dryad.rv15dv4j4; record > description (TechnicalInfo), paragraph 6 of text/nm000877__9.txt]"
+   },
+   "verdict": "agree",
+   "note": "release README (data files); the paper states 128 acquisition channels"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "cap",
+    "quote": "stereotyped tilting of the cap towards the left ear",
+    "location": "Methods > Recording of individual optode and electrode placement",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Recording of individual optode and electrode placement, paragraph 19 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Cz"
+    ],
+    "quote": "the middle anterior optode was placed 1 cm above the nasion; the middle posterior optode was placed in line with the inion; and the CZ optode was aligned with the anatomical CZ",
+    "location": "Methods > Functional near infrared spectroscopy (fNIRS)",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "also nasion (+1 cm) and inion landmarks"
+  },
+  {
+   "fact": "placement.digitized",
+   "deposit": {
+    "value": "no optode coordinates (n/a)",
+    "file": "sub-01/ses-H/nirs/sub-01_ses-H_optodes.tsv"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "locations of optodes and electrodes were recorded for each participant using the Structure Sensor scanner (XRPro LLC, Saratov, RU)",
+    "location": "Methods > Recording of individual optode and electrode placement",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Recording of individual optode and electrode placement, paragraph 19 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Structure Sensor 3D scanner (photogrammetric 3D model)",
+    "quote": "locations of optodes and electrodes were recorded for each participant using the Structure Sensor scanner (XRPro LLC, Saratov, RU)",
+    "location": "Methods > Recording of individual optode and electrode placement",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Recording of individual optode and electrode placement, paragraph 19 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 21,
+    "file": "sub-* folders (21); participants.tsv rows 21"
+   },
+   "paper": {
+    "value": 21,
+    "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "19 completed both partners, 2 one partner each (n = 20 per partner)"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 35.6,
+    "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     20,
+     68
+    ],
+    "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "mean age = 35.6 yrs with a range from 20 to 68 yrs",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
+    "location": "Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Yale Institutional Review Board",
+   "quote": "All participants provided written consent according to the Yale Institutional Review Board as specified by Protocol # 1501,015,178.",
+   "location": "Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+  },
+  "protocol_number": {
+   "value": "1501,015,178",
+   "quote": "All participants provided written consent according to the Yale Institutional Review Board as specified by Protocol # 1501,015,178.",
+   "location": "Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+  },
+  "consent": {
+   "value": "written consent",
+   "quote": "All participants provided written consent according to the Yale Institutional Review Board",
+   "location": "Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12140127 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.neuroimage.2025.121219; Methods > Participants, paragraph 13 of text/nm000877__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
+  "parsed": {
+   "surname": "Hirsch",
+   "year": 2025
+  },
+  "document_first_author": "Megan Kelley",
+  "document_year": 2025,
+  "mismatches": [
+   {
+    "field": "first author",
+    "name": "Hirsch",
+    "document": "Megan Kelley"
+   }
+  ]
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "creativecommons.org/licenses/by-nc-nd/4.0/",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

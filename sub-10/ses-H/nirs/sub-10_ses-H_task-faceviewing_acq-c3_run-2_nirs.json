@@ -50,5 +50,7 @@
       "Source": "Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf",
       "Quote": "Shimadzu near-infrared optical brain-function imaging systems use three wavelengths - 780, 805, and 830 nm."
     }
-  }
+  },
+  "Manufacturer": "Shimadzu",
+  "ManufacturersModelName": "LABNIRS"
 }
