@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG and eye-tracking data from twenty-one participants viewing real faces, collected to examine how visual sensing behavior relates to neural activity during spatiotemporal face processing. This copy contains the fNIRS recordings (hemoglobin concentration signals) from the faceviewing task, converted to BIDS-NIRS in SNIRF format. The data originate from a public Dryad release and accompany a NeuroImage paper on face processing modified by visual sensing.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Hemoglobin signals (HbO, HbR) are provided in mM·cm. Recordings were converted from released table files to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 21 participants viewing real faces, converted to BIDS-NIRS (SNIRF) from a public Dryad release. The original study acquired fNIRS, EEG, and eye-tracking simultaneously to relate visual sensing behavior to neural activity during face viewing. The converted files contain hemoglobin (HbO/HbR) concentration signals for the face-viewing task.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (780, 805, 830 nm) with simultaneous EEG and eye tracking. Hemoglobin signals are in mM·cm and were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,21 +29,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "face perception"
     },
     {
       "term": "eye tracking"
     },
     {
+      "term": "hemoglobin"
+    },
+    {
       "term": "visual sensing"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,32 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "e36a616f9052ce968b9b5bf1d9b1c91323eb71ab0a2b0e1c02a29b058e4ec23c"
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Mental Health, 1R01MH119430"
+    },
+    {
+      "funder_name": "National Institute of Mental Health, R01MH107513"
+    },
+    {
+      "funder_name": "National Institutes of Health"
+    },
+    {
+      "funder_name": "National Institute of Neurological Disorders and Stroke",
+      "award_number": "1F99NS129174-01A1"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01 MH107513-01"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "1R01MH119430-01"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH111629"
+    }
+  ],
+  "source_hash": "e432385af895a3e14ed8335c00e1f0150988b0781bedfde8280b5515e7f0dfc4"
 }
