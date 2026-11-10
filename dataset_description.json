@@ -32,5 +32,14 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219).",
   "EthicsApprovals": [
     "All participants provided written consent according to the Yale Institutional Review Board as specified by Protocol # 1501,015,178."
+  ],
+  "Funding": [
+    "National Institute of Neurological Disorders and Stroke, 1F99NS129174-01A1",
+    "National Institute of Mental Health, R01 MH107513-01",
+    "National Institute of Mental Health, 1R01MH119430-01",
+    "National Institute of Mental Health, 1R01MH119430",
+    "National Institute of Mental Health, R01MH111629",
+    "National Institute of Mental Health, R01MH107513",
+    "National Institutes of Health"
   ]
 }
