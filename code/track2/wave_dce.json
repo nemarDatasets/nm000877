@@ -1,6 +1,70 @@
 {
  "base": "619764ebcb6afe3ee68f82e02d8b85ecb775a1f7",
  "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "followups": [
+  {
+   "base": "f040d652648ffb185dd15bcd3b3cf4654f9d45da",
+   "code_version": "dbb9be6aa28cdee0652d05c4766d52027fec9731 manifest_sha256=4c296401339923f537ff119dcdd311b0abc12c0e28631a5e483c8828e236731e",
+   "inputs": {
+    "C": {
+     "base": "f040d652648ffb185dd15bcd3b3cf4654f9d45da",
+     "json_sha256": "b6caeaeb7f7d8de51420913b984126275552bfa8e244105fef55a6c467b3b07f",
+     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000877.json",
+     "ready_sha256": "8c1ebf79557f8d3f017242c207ce1cdcaecca723be13177aa36007cf28733b5d"
+    }
+   },
+   "payloads_added": [
+    "C"
+   ],
+   "payloads_refused": {
+    "D": "already added by an earlier wave DCE commit (code/track2/wave_dce.json lists it): never added again"
+   },
+   "payloads_skipped": {},
+   "record_sha256_before": "fee567da0ac8980da2bef66653c7b0ca3b8535a2b15787a969fbb5581b397319",
+   "results": {
+    "C": {
+     "codes_added": 3,
+     "column": "trial_type",
+     "evidence": [
+      {
+       "code": "*",
+       "finding": "round 1: 2 code(s) with a stated meaning, unmapped 1. The release README gives a range rule, not per-code names: values >0 and <3000 mark stimulus onsets (1088: about 57 per run; 2: once per run); the second trigger type (4160) is not described. The per-run condition (NF/LF/SF/XF stimulus durations) is in the file names, not in trial_type.",
+       "quote": "",
+       "source": "C/levels/nm000877.json (wave C round 1, READY; snapshot C/c2/r1_snapshot)"
+      },
+      {
+       "code": "*",
+       "finding": "event_codes status partial; mapped 1; papers: 10.1016/j.neuroimage.2025.121219 (oa_html); 10.5061/dryad.rv15dv4j4 (deposit_txt)",
+       "quote": "",
+       "source": "audit317/paper_montage_1111/evidence/nm000877.json (paper round, miner E1)"
+      }
+     ],
+     "existing_differs": 0,
+     "files_changed": [
+      "task-faceviewing_events.json"
+     ],
+     "n_levels": 3,
+     "payload_base": "f040d652648ffb185dd15bcd3b3cf4654f9d45da",
+     "per_file": [
+      {
+       "codes_added": 3,
+       "file": "task-faceviewing_events.json",
+       "how": "Levels added"
+      }
+     ],
+     "status": "added",
+     "unmapped": [
+      "2",
+      "1088",
+      "4160"
+     ]
+    }
+   },
+   "rule": "additions only, the rules of the first wave DCE commit; only payload kinds that this record does not list as added (payloads_added of the first commit and of every earlier follow-up entry); a kind already added is refused, never added again or overwritten",
+   "wave": "DCE2",
+   "written_by": "fnirs_bids.track2_dce build-dce --followup (private NEMAR enrichment, Track 2 wave DCE follow-up)"
+  }
+ ],
  "inputs": {
   "D": {
    "base_commit": "619764ebcb6afe3ee68f82e02d8b85ecb775a1f7",
