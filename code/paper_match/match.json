@@ -255,7 +255,7 @@
   ]
  },
  "_paperenrich": {
-  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "written_by": "enrichment pipeline (paper/report match)",
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "creativecommons.org/licenses/by-nc-nd/4.0/",

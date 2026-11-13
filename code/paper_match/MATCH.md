@@ -2,7 +2,7 @@
 
 - Paper: Megan Kelley (first author) (2025). Spatiotemporal processing of real faces is modified by visual sensing. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121219
 - Association: confirmed (data statement: Dryad record rv15dv4j4 repeats the paper's methods (human/robot face viewing, LABNIRS, Structure Sensor) / deposit ReferencesAndLinks doi:10.506 [...]; N: 21 participants (n = 20 per partner) / deposit 21 sub-* folders, 41 sessions; task: face viewing with a human and a robot partner / deposit TaskName faceviewing, 318 recordings; device: Shimadzu LABNIRS, 40 emitter-detector optode pairs, 128 channels (paper) / 134 channels (release README) / deposit 8.13 Hz, 134 channels per file; authors: Kelley M., Tiede M., Zhang X., Noah J.A., Hirsch J. / deposit Authors: Hirsch, Joy; Kelley, Megan; Tiede, Mark; Zhang, Xian; Noah, J. Adam).
-- Match made by the facts lane against commit 0e7dba789c7d42b01b9f853ac288dd0c690e5aaf; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 0e7dba789c7d of this dataset.
 - Licence of the copy used: creativecommons.org/licenses/by-nc-nd/4.0/ (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
