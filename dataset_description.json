@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during spatiotemporal processing of real faces (Hirsch et al. 2025)",
+  "Name": "fNIRS, EEG and eye tracking of real-face processing with human and robot partners in adults (Kelley et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -19,7 +19,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "8b032ad8cb",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000877/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
