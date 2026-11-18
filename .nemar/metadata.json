@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and eye tracking of real-face processing with human and robot partners in adults (Kelley et al. 2025)",
-  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS), EEG, and eye-tracking recordings from adult participants viewing real faces of human and robot partners. It was collected to examine how visual sensing behavior relates to neural activity during real-face processing. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, covering 21 participants and a face-viewing task.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) with wavelengths of 780, 805 and 830 nm, simultaneously with EEG and eye tracking. Hemoglobin concentration signals (HbO, HbR) are provided in mM.cm and were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS), EEG, and eye-tracking recordings from adult participants viewing real faces of human and robot partners. It was collected to examine how visual sensing behavior relates to neural activity during real-face processing. This copy is converted to BIDS-NIRS (SNIRF) from the public Dryad release and includes hemoglobin concentration signals (HbO and HbR) for a face-viewing task.",
+  "methods_description": "fNIRS data were acquired with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805, 830 nm) simultaneously with EEG and eye tracking. Hemoglobin signals are provided in mM·cm and converted unchanged to SNIRF 1.1. Participants viewed faces in a face-viewing task.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,13 +35,13 @@
       "term": "eye tracking"
     },
     {
-      "term": "face processing"
+      "term": "face perception"
+    },
+    {
+      "term": "real faces"
     },
     {
       "term": "social neuroscience"
-    },
-    {
-      "term": "human-robot interaction"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -120,5 +120,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "d9a8f0861269607a0725c5b248e038cde06b46821e7a6eba794569986cfec0f1"
+  "source_hash": "528a4f165de5a9ec151ec4ecc1e075be7d92933bcbe58d625c62499b30c4adeb"
 }
