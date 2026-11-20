@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, EEG and eye tracking of real-face processing with human and robot partners in adults (Kelley et al. 2025)",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG, and eye-tracking recordings from adult participants viewing real faces of human and robot partners. The study examines how visual sensing behavior relates to spatiotemporal neural activity during real-face processing. This copy converts the fNIRS data from the public Dryad release to BIDS-NIRS (SNIRF) format, with hemoglobin (HbO/HbR) channels and event markers for a face-viewing task.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) with wavelengths of 780, 805, and 830 nm, alongside simultaneous EEG and eye tracking. Hemoglobin signals were released as HbO and HbR in mM·cm and converted unchanged to SNIRF 1.1 files with face-viewing task events.",
+  "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants viewing real faces, collected simultaneously with EEG and eye-tracking in the original study. It investigates how visual sensing behavior relates to neural activity during real face processing. The data are a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with oxy- and deoxyhemoglobin channels from a Shimadzu LABNIRS system.",
+  "methods_description": "fNIRS data were acquired with a multichannel continuous-wave system (Shimadzu LABNIRS) at wavelengths of 780, 805 and 830 nm during a face-viewing task. Hemoglobin concentration changes (HbO, HbR) are provided in mM·cm. The original tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,22 +29,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "face perception"
+    },
+    {
+      "term": "visual sensing"
     },
     {
       "term": "eye tracking"
     },
     {
-      "term": "face processing"
-    },
-    {
-      "term": "social interaction"
-    },
-    {
-      "term": "human-robot interaction"
+      "term": "real faces"
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -116,7 +118,8 @@
     ".snirf",
     ".tgz",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "1b54a0b07cbfaad229240b41d277677337c1ab22399af55910606ee4721c627b"
+  "source_hash": "3552ec7cfaa3c8bb6b4a51391c5e1bacf01fe0d461a71b444c250ced0b40db5e"
 }
