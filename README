@@ -41,7 +41,6 @@ Real faces elicit both unique patterns of visual sensing behavior and of neural 
 - signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices of each column are the transmitter/receiver pairs stated by the release; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 318 of 318 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: hemoglobin values are in mM.cm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://europepmc.org/article/PMC/PMC13183561)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf); source/detector of each column as stated by the release (dataset config).
 
 ## Data provenance
@@ -58,7 +57,6 @@ Acquisition facts that the recording files do not state, with where each value c
 | Wavelengths (nm) | 780, 805, 830 | Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf | Shimadzu near-infrared optical brain-function imaging systems use three wavelengths - 780, 805, and 830 nm. | device-spec |
 
 - Flag: Channel layout, Hemoglobin unit, Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Hemoglobin values are in mM.cm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.cm. To get a concentration change, divide by the path length (source-detector distance x DPF): Noah et al. 2015 is the Hirsch lab (this release's lab, New Haven).
 - Channel layout: README places HbO ch1 at column 3; with that offset the HbO/HbR pairs correlate positively and the triplets do not close; shifted by one they anti-correlate as HbO/HbR do. HbT closure only approximate (median R2 0.79-0.85), so the shift is supported but not exact. Supporting convention: the Shimadzu text export starts with 'Time(sec) Task Mark Count' before the oxyHb/deoxyHb/totalHb triplets (h...
 
 ## Optode positions
@@ -98,3 +96,6 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Overlap, identical recordings and missing values (checked 2026-11-28)
 - Identical recordings inside this dataset: 35 groups (70 files) hold exactly the same data values under different labels (for example sub-01_ses-R_task-faceviewing_acq-c1_run-1 = sub-02_ses-R_task-faceviewing_acq-c4_run-1; sub-02_ses-H_task-faceviewing_acq-c1_run-1 = sub-02_ses-H_task-faceviewing_acq-c1_run-2; sub-02_ses-H_task-faceviewing_acq-c2_run-1 = sub-02_ses-H_task-faceviewing_acq-c2_run-2); all groups are listed in code/identical_recordings.tsv. The converter writes one output per source file and compared every output with its source file (equal), so these files have identical content in the release; which label is the right one is not known.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 318 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
