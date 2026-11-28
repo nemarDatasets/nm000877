@@ -1,7 +1,7 @@
 {
   "Name": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
     "Hirsch, Joy",
@@ -16,6 +16,10 @@
     "https://doi.org/10.1016/j.neuroimage.2025.121219"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.5061/dryad.rv15dv4j4) says: \"Raw fNIRS optical density data were converted to changes in relative chromophore concentrations using a Beer-Lambert equation 77,78 .\" Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "8b032ad8cb",
@@ -42,5 +46,5 @@
     "National Institute of Mental Health, R01MH107513",
     "National Institutes of Health"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

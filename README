@@ -3,7 +3,9 @@
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121219-blue)](https://doi.org/10.1016/j.neuroimage.2025.121219)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- The repository record (doi:10.5061/dryad.rv15dv4j4) says: "Raw fNIRS optical density data were converted to changes in relative chromophore concentrations using a Beer-Lambert equation 77,78 ." Source format as read by the converter: signal tables.
 ## Original description (repository metadata, shortened)
 
 Real faces elicit both unique patterns of visual sensing behavior and of neural activity. To investigate the relationship between these phenomena, twenty participants underwent simultaneous acquisition of functional near infrared spectroscopy (fNIRS), electroencephalography (EEG), and eye-tracking [...]
