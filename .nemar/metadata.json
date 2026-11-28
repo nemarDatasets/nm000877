@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants viewing real faces, acquired simultaneously with EEG and eye-tracking in the original study. It was designed to investigate the relationship between visual sensing behavior and neural activity during face viewing. This BIDS-NIRS (SNIRF) copy provides oxygenated and deoxygenated hemoglobin concentration changes from the public Dryad release, converted without altering the values.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805 and 830 nm) during a face-viewing task. Optical density data were converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The release was converted to SNIRF 1.1 with values unchanged.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS release from a study of real-face viewing, in which participants underwent simultaneous fNIRS, EEG and eye-tracking recording. It contains oxygenated and deoxygenated haemoglobin concentration changes from 21 participants performing a face-viewing task. The data investigate how visual sensing behavior relates to neural activity during real face processing.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Raw optical density data were converted to relative chromophore concentration changes with the Beer-Lambert equation. The values were converted unchanged to SNIRF 1.1 as processed HbO/HbR channels.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,19 +29,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "face perception"
-    },
-    {
-      "term": "real faces"
+      "term": "face processing"
     },
     {
       "term": "eye tracking"
     },
     {
+      "term": "visual sensing"
+    },
+    {
       "term": "hemoglobin"
     },
     {
-      "term": "social neuroscience"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -116,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b25eccc5dfc3ea36722368865519f46aa9c56f16ad366e71bef24cc129dc2c8d"
+  "source_hash": "6365e30e1abbd408822a0e812bc647b668603f6fd756e49d8c54a916fde8d357"
 }
