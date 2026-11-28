@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants viewing real faces, collected simultaneously with EEG and eye-tracking in the original study. It investigates how visual sensing behavior relates to neural activity during real face processing. The data are a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with oxy- and deoxyhemoglobin channels from a Shimadzu LABNIRS system.",
-  "methods_description": "fNIRS data were acquired with a multichannel continuous-wave system (Shimadzu LABNIRS) at wavelengths of 780, 805 and 830 nm during a face-viewing task. Hemoglobin concentration changes (HbO, HbR) are provided in mM·cm. The original tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings of 21 participants viewing real faces, collected simultaneously with EEG and eye-tracking in the original study. It was designed to relate visual sensing behavior to neural activity during live face viewing. The BIDS-NIRS (SNIRF) copy provides oxygenated and deoxygenated hemoglobin concentration changes for 318 recordings from the original Dryad release.",
+  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS multichannel continuous-wave system (wavelengths 780, 805 and 830 nm). Optical density was converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. Participants performed a face-viewing task, and the values were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Hirsch, Joy": {
       "orcid": "0000-0002-1418-6489",
@@ -32,21 +32,16 @@
       "term": "face perception"
     },
     {
-      "term": "visual sensing"
-    },
-    {
       "term": "eye tracking"
     },
     {
-      "term": "real faces"
+      "term": "visual sensing"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -121,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3552ec7cfaa3c8bb6b4a51391c5e1bacf01fe0d461a71b444c250ced0b40db5e"
+  "source_hash": "a2f25393fd5575f2bb4b57eb643c3e1d53ec48f6920e5cd5af9d69b3286f5ab2"
 }
