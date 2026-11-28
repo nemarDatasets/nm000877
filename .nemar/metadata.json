@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
-  "description": "This dataset contains fNIRS recordings of 21 participants viewing real faces, collected simultaneously with EEG and eye-tracking in the original study. It was designed to relate visual sensing behavior to neural activity during live face viewing. The BIDS-NIRS (SNIRF) copy provides oxygenated and deoxygenated hemoglobin concentration changes for 318 recordings from the original Dryad release.",
-  "methods_description": "fNIRS data were acquired with a Shimadzu LABNIRS multichannel continuous-wave system (wavelengths 780, 805 and 830 nm). Optical density was converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. Participants performed a face-viewing task, and the values were converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants viewing real faces, acquired simultaneously with EEG and eye-tracking in the original study. It was designed to investigate the relationship between visual sensing behavior and neural activity during face viewing. This BIDS-NIRS (SNIRF) copy provides oxygenated and deoxygenated hemoglobin concentration changes from the public Dryad release, converted without altering the values.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805 and 830 nm) during a face-viewing task. Optical density data were converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The release was converted to SNIRF 1.1 with values unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "face perception"
     },
     {
-      "term": "eye tracking"
+      "term": "real faces"
     },
     {
-      "term": "visual sensing"
+      "term": "eye tracking"
     },
     {
       "term": "hemoglobin"
@@ -116,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a2f25393fd5575f2bb4b57eb643c3e1d53ec48f6920e5cd5af9d69b3286f5ab2"
+  "source_hash": "b25eccc5dfc3ea36722368865519f46aa9c56f16ad366e71bef24cc129dc2c8d"
 }
