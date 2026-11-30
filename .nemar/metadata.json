@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS release from a study of real-face viewing, in which participants underwent simultaneous fNIRS, EEG and eye-tracking recording. It contains oxygenated and deoxygenated haemoglobin concentration changes from 21 participants performing a face-viewing task. The data investigate how visual sensing behavior relates to neural activity during real face processing.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) using wavelengths of 780, 805 and 830 nm. Raw optical density data were converted to relative chromophore concentration changes with the Beer-Lambert equation. The values were converted unchanged to SNIRF 1.1 as processed HbO/HbR channels.",
+  "description": "This dataset contains simultaneous fNIRS recordings of oxygenated and deoxygenated hemoglobin concentration changes from participants viewing real faces. It accompanies a study of how visual sensing behavior modulates the spatiotemporal neural processing of real faces. The data were acquired alongside EEG and eye-tracking and converted to BIDS-NIRS (SNIRF) from the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805, 830 nm) during a face-viewing task. Optical density was converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The release values are kept unchanged in the BIDS-NIRS conversion.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "face processing"
+      "term": "face perception"
     },
     {
       "term": "eye tracking"
@@ -41,9 +41,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -103,7 +101,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.13 GB (288 files)"
+    "4.15 GB (572 files)"
   ],
   "formats": [
     ".csv",
@@ -118,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6365e30e1abbd408822a0e812bc647b668603f6fd756e49d8c54a916fde8d357"
+  "source_hash": "e81289bf5238b13a80b64c3fd2f53d9260e552e158f609ed39cf4aef38718f66"
 }
