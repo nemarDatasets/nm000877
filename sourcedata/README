@@ -1,6 +1,6 @@
 # sourcedata of this NEMAR copy
 
-## dryad_10.5061_dryad.rv15dv4j4/: the original release, exactly as downloaded
+## dryad_10.5061_dryad.rv15dv4j4/: selected provenance and metadata files from the source release
 
 - Source: dryad dryad:10.5061/dryad.rv15dv4j4, DOI https://doi.org/10.5061/dryad.rv15dv4j4, URL https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4
 - Title (repository metadata): Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd)). Citation: Spatiotemporal processing of real faces is modified by visual sensing, NeuroImage 2025, https://doi.org/10.1016/j.neuroimage.2025.121219.
 
+## Omitted source files (2026-12-02)
+
+- Omitted redundant unscreened archive data.tgz from sourcedata/dryad_10.5061_dryad.rv15dv4j4/ (converted BIDS SNIRF files are included; original archive remains at https://doi.org/10.5061/dryad.rv15dv4j4).

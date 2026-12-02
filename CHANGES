@@ -1,3 +1,7 @@
+1.0.17 2026-12-02
+  - Omitted redundant unscreened archive data.tgz from sourcedata/dryad_10.5061_dryad.rv15dv4j4/.
+  - Removed stale no-licence boilerplate and updated sourcedata/README.
+
 1.0.16 2026-12-02
   - Enrichment: Name 'Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
