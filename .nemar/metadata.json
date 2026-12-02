@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)",
-  "description": "This dataset contains simultaneous fNIRS recordings of oxygenated and deoxygenated hemoglobin concentration changes from participants viewing real faces. It accompanies a study of how visual sensing behavior modulates the spatiotemporal neural processing of real faces. The data were acquired alongside EEG and eye-tracking and converted to BIDS-NIRS (SNIRF) from the public Dryad release.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805, 830 nm) during a face-viewing task. Optical density was converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The release values are kept unchanged in the BIDS-NIRS conversion.",
+  "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
+  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), EEG, and eye-tracking recordings from twenty-one adults viewing real faces, collected to relate visual sensing behavior to neural activity. This BIDS-NIRS (SNIRF) derivative contains oxygenated and deoxygenated haemoglobin concentration changes from a face-viewing task, converted unchanged from the public Dryad release.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (LABNIRS, Shimadzu) at about 8.13 Hz. Raw optical density data were converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The release tables were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,13 +35,13 @@
       "term": "eye tracking"
     },
     {
-      "term": "visual sensing"
+      "term": "EEG"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "social neuroscience"
+      "term": "visual sensing"
     }
   ],
   "related_identifiers": [
@@ -107,7 +107,6 @@
     ".csv",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -116,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e81289bf5238b13a80b64c3fd2f53d9260e552e158f609ed39cf4aef38718f66"
+  "source_hash": "a6da1f8c4fca54dd69b9d0b5a8a67be70fc7a4dc7e6e19c9b5baf5069ac4bec3"
 }
