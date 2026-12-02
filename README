@@ -1,4 +1,4 @@
-# Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry (fNIRS)
+# Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuroimage.2025.121219-blue)](https://doi.org/10.1016/j.neuroimage.2025.121219)
 
@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Real faces elicit both unique patterns of visual sensing behavior and of neural activity. To investigate the relationship between these phenomena, twenty participants underwent simultaneous acquisition of functional near infrared spectroscopy (fNIRS), electroencephalography (EEG), and eye-tracking [...]
 
+
+## Citation and contact
+
+Hirsch, Joy, Kelley, Megan, Tiede, Mark, Zhang, Xian, Noah, J. Adam. "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry". https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: dryad (dryad:10.5061/dryad.rv15dv4j4)
@@ -19,6 +24,17 @@ Real faces elicit both unique patterns of visual sensing behavior and of neural 
 - Publication year: 2025
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.1016/j.neuroimage.2025.121219 (Spatiotemporal processing of real faces is modified by visual sensing) [paper link (confirmed, repo;reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All participants provided written consent according to the Yale Institutional Review Board as specified by Protocol # 1501,015,178..
+
+
+## At a glance
+
+- 21 participant(s); 318 SNIRF recording(s); task(s): faceviewing; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
