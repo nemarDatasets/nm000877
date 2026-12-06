@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "Simultaneous functional near-infrared spectroscopy (fNIRS), electroencephalography and eye-tracking recordings from adult participants viewing real faces, used to relate visual sensing behavior to neural activity. This BIDS-NIRS derivative holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during a face-viewing task. It is a signal-identical conversion of a public Dryad release.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS; wavelengths 780, 805 and 830 nm). Raw optical density was converted to relative HbO and HbR concentration changes using the Beer-Lambert equation. The recordings were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Dryad release of simultaneous fNIRS, EEG and eye-tracking recordings from adult participants viewing real faces. It holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during a face-viewing task. The data were collected to examine how visual sensing behaviour relates to neural activity during real face processing.",
+  "methods_description": "fNIRS data were acquired with a multichannel continuous-wave system (Shimadzu LABNIRS; wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Optical density was converted to relative HbO and HbR concentration changes with the Beer-Lambert equation. The release tables were converted unchanged to SNIRF 1.1.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "face perception"
+      "term": "face processing"
     },
     {
       "term": "eye tracking"
@@ -42,6 +42,9 @@
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -68,12 +71,6 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institute of Mental Health, 1R01MH119430"
-    },
-    {
-      "funder_name": "National Institute of Mental Health, R01MH107513"
-    },
-    {
       "funder_name": "National Institutes of Health"
     },
     {
@@ -90,7 +87,15 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
+      "award_number": "1R01MH119430"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
       "award_number": "R01MH111629"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH107513"
     }
   ],
   "resource_type_general": "Dataset",
@@ -112,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a37758bcdf2ac6b53bf751ca14d3bf1367aa95778458190dfd2a9517d3b39d09"
+  "source_hash": "d8e5ef7eb3fc6ceb4599a11aa6461ffefb17f9bc4fac82d0cbf158f92d45b749"
 }
