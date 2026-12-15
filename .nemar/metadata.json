@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Dryad release of simultaneous fNIRS, EEG and eye-tracking recordings from adult participants viewing real faces. It holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during a face-viewing task. The data were collected to examine how visual sensing behaviour relates to neural activity during real face processing.",
-  "methods_description": "fNIRS data were acquired with a multichannel continuous-wave system (Shimadzu LABNIRS; wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Optical density was converted to relative HbO and HbR concentration changes with the Beer-Lambert equation. The release tables were converted unchanged to SNIRF 1.1.",
+  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS), EEG and eye-tracking recordings from participants viewing real faces. It was collected to examine how visual sensing behavior relates to neural activity during real face processing. This BIDS-NIRS (SNIRF) copy holds oxygenated and deoxygenated hemoglobin concentration changes recorded during a face-viewing task from 21 participants.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805 and 830 nm; sampling rate about 8.13 Hz). Optical density data were converted to relative chromophore concentration changes (HbO, HbR) with the Beer-Lambert equation. Participants performed a face-viewing task, with simultaneous EEG and eye-tracking acquisition.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,12 @@
       "term": "visual sensing"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "social neuroscience"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -117,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d8e5ef7eb3fc6ceb4599a11aa6461ffefb17f9bc4fac82d0cbf158f92d45b749"
+  "source_hash": "0c946dfbc02bed76c8e85551f8197ab25cfc11b5981f375c91fa3e9f8a3a6ff1"
 }
