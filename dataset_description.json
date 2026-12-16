@@ -30,7 +30,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5061/dryad.rv15dv4j4",
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4"
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219).",

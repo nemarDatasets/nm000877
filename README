@@ -13,7 +13,7 @@ Real faces elicit both unique patterns of visual sensing behavior and of neural 
 
 ## Citation and contact
 
-Hirsch, Joy, Kelley, Megan, Tiede, Mark, Zhang, Xian, Noah, J. Adam. "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry". https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4. This deposit is a signal-identical BIDS conversion of that release.
+Hirsch, Joy, Kelley, Megan, Tiede, Mark, Zhang, Xian, Noah, J. Adam. "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry". https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Hirsch, Joy, Kelley, Megan, Tiede, Mark, Zhang, Xian, Noah, J. Adam. "Spatiotemp
 
 ## At a glance
 
-- 21 participant(s); 318 SNIRF recording(s); task(s): faceviewing; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is signal-identical; details in Conversion below).
+- 21 participant(s); 318 SNIRF recording(s); task(s): faceviewing; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
