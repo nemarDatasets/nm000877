@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS), EEG and eye-tracking recordings from participants viewing real faces. It was collected to examine how visual sensing behavior relates to neural activity during real face processing. This BIDS-NIRS (SNIRF) copy holds oxygenated and deoxygenated hemoglobin concentration changes recorded during a face-viewing task from 21 participants.",
-  "methods_description": "fNIRS data were collected with a multichannel continuous-wave Shimadzu LABNIRS system (wavelengths 780, 805 and 830 nm; sampling rate about 8.13 Hz). Optical density data were converted to relative chromophore concentration changes (HbO, HbR) with the Beer-Lambert equation. Participants performed a face-viewing task, with simultaneous EEG and eye-tracking acquisition.",
+  "description": "This dataset contains simultaneously acquired functional near-infrared spectroscopy (fNIRS) recordings from participants viewing real faces, converted to BIDS-NIRS (SNIRF). It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during a face-viewing task. The study examines how visual sensing behavior relates to spatiotemporal neural processing of real faces. The data are a derivative copy of a public Dryad release.",
+  "methods_description": "fNIRS data were collected with a multichannel continuous-wave system (Shimadzu LABNIRS) at about 8.13 Hz, with wavelengths of 780, 805 and 830 nm. Raw optical density was converted to relative chromophore concentrations (HbO, HbR) using the Beer-Lambert equation. The original study also acquired EEG and eye-tracking simultaneously.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,21 +32,16 @@
       "term": "face processing"
     },
     {
-      "term": "eye tracking"
-    },
-    {
-      "term": "EEG"
+      "term": "real faces"
     },
     {
       "term": "visual sensing"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "eye tracking"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -110,6 +105,7 @@
   ],
   "formats": [
     ".csv",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -119,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0c946dfbc02bed76c8e85551f8197ab25cfc11b5981f375c91fa3e9f8a3a6ff1"
+  "source_hash": "528996361ab2afa8c002d7dd870e802639c0ce414592360cf5694b542af89c11"
 }
