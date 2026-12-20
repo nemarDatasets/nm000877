@@ -8,7 +8,7 @@ NEMAR copy of the public fNIRS release at [Dryad](https://doi.org/10.5061/dryad.
 - Sessions: 41, counted from the `sub-*/ses-*` tree.
 - Recordings: 318 SNIRF files.
 - Task: `faceviewing`.
-- Sampling frequency: 8.13008 Hz in every `*_nirs.json` sidecar.
+- Sampling frequency: 8.13 Hz (8.13008 Hz) in every `*_nirs.json` sidecar.
 - Channels per recording: 268 BIDS `NIRSCWAMPLITUDE` channels in every `*_channels.tsv` file: 134 HbO channels plus 134 HbR channels (134 pairs).
 - Total duration: 15.338 hours.
 
@@ -20,7 +20,7 @@ Hirsch, Joy; Kelley, Megan; Tiede, Mark; Zhang, Xian; Noah, J. Adam. “Spatiote
 
 ## Conversion
 
-Signal tables were written to SNIRF 1.1. Hemoglobin columns became processed HbO/HbR channels; values were not filtered, resampled, cropped, or rescaled. Events were written to one `events.tsv` per recording where present. No optode positions are available in the converted recordings. The source-to-BIDS subject mapping is in `sourcedata/subject_map.tsv`.
+Signal tables were written to SNIRF 1.1. Hemoglobin columns became processed HbO/HbR channels; values were not filtered, resampled, cropped, or rescaled. Events were written to one `events.tsv` per recording where present. No optode positions are available in the converted recordings. The source-to-BIDS subject mapping is in `sourcedata/participant_labels.tsv`.
 
 ## Participants and ethics
 
@@ -39,7 +39,7 @@ task-faceviewing_events.json
 code/
   conversion/  paper_match/  pipeline/  processing/  qc/  review/  track2/
 sourcedata/
-  LICENCE-source.txt  README  subject_map.tsv
+  LICENCE-source.txt  README  participant_labels.tsv
   dryad_10.5061_dryad.rv15dv4j4/EXCLUDED.tsv
   dryad_10.5061_dryad.rv15dv4j4/FileExistTable.csv
   dryad_10.5061_dryad.rv15dv4j4/MANIFEST.tsv
