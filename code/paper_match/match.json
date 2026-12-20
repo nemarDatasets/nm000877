@@ -1,13 +1,13 @@
 {
  "nm": "nm000877",
- "written_utc": "2026-11-08T16:56:35Z",
+ "written_utc": "<DATE_TIME>",
  "matched_against": {
   "repo": "nemarDatasets/nm000877",
   "branch": "main",
   "sha": "0e7dba789c7d42b01b9f853ac288dd0c690e5aaf",
-  "commit_date": "2026-11-05T21:32:24+00:00",
+  "commit_date": "<DATE_TIME>",
   "commit_subject": "1.0.1: add sourcedata/ (original release, 3 files), code/ (conversion code 8b032ad8cb, review, gate), code/qc/ (units, channels)",
-  "cloned_utc": "2026-11-08T15:31:07Z",
+  "cloned_utc": "<DATE_TIME>",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
  },
  "document": {
@@ -22,7 +22,7 @@
   "year": 2025,
   "licence_of_this_copy": "creativecommons.org/licenses/by-nc-nd/4.0/",
   "plain_text": "text/nm000877.txt",
-  "meta": "text/nm000877.meta.json"
+  "meta": "text/nm000877metadata.json"
  },
  "association": {
   "verdict": "confirmed",

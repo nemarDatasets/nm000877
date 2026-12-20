@@ -3,7 +3,7 @@
     "layout": {
       "value": "405 cols: col1 time s, col2 trigger, col3 all-zero (undocumented), cols 4-405 = 134 x (HbO, HbR, HbT) per README order",
       "confidence": "derived-from-data",
-      "source": "R6/logs/fb-facts-fl-dryad2.log (R6/facts/fl/jobs/dryad_cols.py)",
+      "source": "relative-work/logs/fb-facts-fl-dryad2.log (relative-work/facts/fl/jobs/dryad_cols.py)",
       "quote": "all-zero cols (0-based): [2]; offset 3: median corr(O,R)=-0.65/-0.86/-0.61; offset 2 (README literal): corr(O,R)=+0.39/+0.15/+0.39",
       "note": "README places HbO ch1 at column 3; with that offset the HbO/HbR pairs correlate positively and the triplets do not close; shifted by one they anti-correlate as HbO/HbR do. HbT closure only approximate (median R2 0.79-0.85), so the shift is supported but not exact. Supporting convention: the Shimadzu text export starts with 'Time(sec) Task Mark Count' before the oxyHb/deoxyHb/totalHb triplets (https://mne.discourse.group/t/how-to-convert-data-in-txt-format-collected-from-shimadzu-near-infrared-equipment-into-rawnirx-format-that-can-be-processed-by-mne/8629), so a third all-zero bookkeeping column before the data is expected; the README's 'Column 3 = HbO ch1' skips it."
     },
@@ -45,28 +45,28 @@
     "device.make": {
       "value": "Shimadzu",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match <DATE>)",
       "quote": "Data were collected using a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "device.model": {
       "value": "LABNIRS",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match <DATE>)",
       "quote": "Data were collected using a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "placement.n_channels": {
       "value": 134,
       "confidence": "paper",
-      "source": "paper doi:10.5061/dryad.rv15dv4j4, record > description (TechnicalInfo), paragraph 6 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.5061/dryad.rv15dv4j4, record > description (TechnicalInfo), paragraph 6 (paper/report match <DATE>)",
       "quote": "There are a total of 134 channels.",
       "note": "paper/report match verdict agree: the deposited data agree (release README (data files); the paper states 128 acquisition channels)"
     },
     "placement.holder": {
       "value": "cap",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match <DATE>)",
       "quote": "stereotyped tilting of the cap towards the left ear",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
@@ -75,35 +75,35 @@
         "Cz"
       ],
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Functional near infrared spectroscopy (fNIRS), paragraph 16 (paper/report match <DATE>)",
       "quote": "the middle anterior optode was placed 1 cm above the nasion; the middle posterior optode was placed in line with the inion; and the CZ optode was aligned with the anatomical CZ",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (also nasion (+1 cm) and inion landmarks)"
     },
     "placement.digitized": {
       "value": "yes",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match <DATE>)",
       "quote": "locations of optodes and electrodes were recorded for each participant using the Structure Sensor scanner (XRPro LLC, Saratov, RU)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "placement.digitizer": {
       "value": "Structure Sensor 3D scanner (photogrammetric 3D model)",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Recording of individual optode and electrode placement, paragraph 19 (paper/report match <DATE>)",
       "quote": "locations of optodes and electrodes were recorded for each participant using the Structure Sensor scanner (XRPro LLC, Saratov, RU)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "participants.n": {
       "value": 21,
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match <DATE>)",
       "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs) were recruited",
       "note": "paper/report match verdict agree: the deposited data agree (19 completed both partners, 2 one partner each (n = 20 per partner))"
     },
     "participants.age_mean": {
       "value": 35.6,
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match <DATE>)",
       "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
@@ -113,21 +113,21 @@
         68
       ],
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match <DATE>)",
       "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "participants.age_unit": {
       "value": "years",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match <DATE>)",
       "quote": "mean age = 35.6 yrs with a range from 20 to 68 yrs",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     },
     "participants.population": {
       "value": "adults",
       "confidence": "paper",
-      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "source": "paper doi:10.1016/j.neuroimage.2025.121219, Methods > Participants, paragraph 13 (paper/report match <DATE>)",
       "quote": "Twenty-one participants (11 female, mean age = 35.6 yrs with a range from 20 to 68 yrs)",
       "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }

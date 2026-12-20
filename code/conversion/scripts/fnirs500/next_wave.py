@@ -11,7 +11,7 @@ MANIFEST.jsonl is manifest.py output for --class CONTAINER_TO_PEEK (current veri
 it has files, its cid and its dataset identity (common.dataset_identity: doi:/dataverse:/dryad:doi: spellings, case)
 appear in none of the QUEUED manifests, and no ledger claim exists for any spelling. Background: the containers
 manifest waves were built once (prep_containers.sh) and never refreshed, so records that became CONTAINER_TO_PEEK in
-later classify runs were never downloaded and the open loops logged 'opened 0' (debug 2026-11-04, problem C).
+later classify runs were never downloaded and the open loops logged 'opened 0' (debug <DATE>, problem C).
 """
 import json
 import os

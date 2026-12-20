@@ -82,9 +82,9 @@ for name, s in [
     ('wild_hyperscan', 'hyperscan*'),
     ('restype_dataset_q', 'fNIRS AND metadata.resource_type.id:dataset'),
     ('restype_legacy_q', 'fNIRS AND resource_type.type:dataset'),
-    ('pubdate_range', 'fNIRS AND metadata.publication_date:[2023-01-01 TO 2023-12-31]'),
-    ('pubdate_legacy', 'fNIRS AND publication_date:[2023-01-01 TO 2023-12-31]'),
-    ('created_range', 'fNIRS AND created:[2023-01-01 TO 2023-12-31]'),
+    ('pubdate_range', 'fNIRS AND metadata.publication_date:[<DATE> TO <DATE>]'),
+    ('pubdate_legacy', 'fNIRS AND publication_date:[<DATE> TO <DATE>]'),
+    ('created_range', 'fNIRS AND created:[<DATE> TO <DATE>]'),
     ('files_key_snirf', 'files.entries.key:*.snirf'),
     ('files_ext_snirf', 'files.entries.ext:snirf'),
     ('files_key_legacy', 'files.key:*.snirf'),
@@ -162,8 +162,8 @@ for name, params in [
     ('oai_get_datacite4', {'verb': 'GetRecord', 'identifier': 'oai:zenodo.org:5529797', 'metadataPrefix': 'datacite'}),
     ('oai_get_dcat', {'verb': 'GetRecord', 'identifier': 'oai:zenodo.org:5529797', 'metadataPrefix': 'dcat'}),
     ('oai_get_marc', {'verb': 'GetRecord', 'identifier': 'oai:zenodo.org:5529797', 'metadataPrefix': 'marcxml'}),
-    ('oai_listrec_day', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '2025-06-02', 'until': '2025-06-02'}),
-    ('oai_listrec_dc_day', {'verb': 'ListRecords', 'metadataPrefix': 'oai_dc', 'from': '2025-06-02', 'until': '2025-06-02'}),
+    ('oai_listrec_day', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '<DATE>', 'until': '<DATE>'}),
+    ('oai_listrec_dc_day', {'verb': 'ListRecords', 'metadataPrefix': 'oai_dc', 'from': '<DATE>', 'until': '<DATE>'}),
     ('oai_set_openaire_data', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'set': 'openaire_data'}),
 ]:
     t0 = time.time()

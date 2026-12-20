@@ -9,7 +9,7 @@
     "kind": "datacite",
     "role": "dataset",
     "sha256": "b036da7a05aef4aac41b7fcac3558e37941be95164d62e3208ca3074bd136076",
-    "utc": "2026-11-09T17:30:10Z"
+    "utc": "<DATE_TIME>"
    },
    {
     "doi": "10.1016/j.neuroimage.2025.121219",
@@ -17,7 +17,7 @@
     "kind": "crossref",
     "role": "paper",
     "sha256": "a04ca16d09563c4181247ed4ee6fa3a3dd8a8ca8442230d2aa062ff51d10b772",
-    "utc": "2026-11-09T17:30:10Z"
+    "utc": "<DATE_TIME>"
    }
   ],
   "n": 7,
@@ -35,5 +35,5 @@
    "rows_mapped": 85224
   }
  },
- "written_by": "fnirs_bids.track2 build-ab (private NEMAR enrichment, Track 2 waves A+B)"
+ "written_by": "fnirs_bids.track2 build-ab (NEMAR enrichment, Track 2 waves A+B)"
 }

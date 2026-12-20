@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fNIRS census, curation pass: optode/channel POSITION evidence, short channels and data units per record.
 
-Read-only on R5/data. Runs inside Voyager Jobs (census_run.sh positions N). One JSON per record in <out>/rec/.
+Read-only on relative-data/data. Runs inside compute environment Jobs (census_run.sh positions N). One JSON per record in <out>/rec/.
 
 For every downloaded record the scanner lists all files (archives included, nested up to depth 3) and:
   * classifies file NAMES that carry positions: BIDS *_optodes.tsv / *_coordsystem.json, NIRx *_probeInfo.mat / *.tpl /
@@ -31,7 +31,7 @@ import open_containers as oc  # noqa: E402
 import census as C  # noqa: E402
 
 np = oc.np
-CODE_TAG = 'positions-2026-11-04a'
+CODE_TAG = 'positions-<DATE>a'
 TMP = os.environ.get('OPEN_TMP') or tempfile.gettempdir()
 RECORD_BUDGET = int(os.environ.get('POS_RECORD_BUDGET', '1500'))   # seconds per record before we stop opening files
 MAX_EXTRACT = 2_000_000_000                                         # do not extract members above this to sample them

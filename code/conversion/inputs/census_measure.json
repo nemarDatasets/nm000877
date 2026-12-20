@@ -1,8 +1,8 @@
 {
  "cid": "dryad:10.5061/dryad.rv15dv4j4",
- "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dryad/10.5061_dryad.rv15dv4j4",
- "time": "2026-11-04T15:43:06Z",
+ "code": "census-<DATE>c",
+ "target_dir": "<PATH_TO_DATA>",
+ "time": "<DATE_TIME>",
  "recordings": [
   {
    "format": "generic:csv",

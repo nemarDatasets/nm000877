@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""dep1024d date + header scan (read-only). For every text file of a tree (or of a file list) count date strings whose DAY is not 01
-with the dep1024b_datescrub patterns (dd Mon yyyy, Mon dd yyyy, yyyy-mm-dd, dd/mm/yyyy, compact yyyymmdd) plus dd.mm.yy(yy);
+"""internal-stage date + header scan (read-only). For every text file of a tree (or of a file list) count date strings whose DAY is not 01
+with the internal-stage patterns (dd Mon yyyy, Mon dd yyyy, yyyy-mm-dd, dd/mm/yyyy, compact yyyymmdd) plus dd.mm.yy(yy);
 read EDF headers (patient, recording, startdate) and BrainVision .vmrk 'New Segment' timestamps. Matched values are NEVER printed:
-only file, pattern name and count.  Usage: dep1024d_datescan.py <tree> [--files listfile]
+only file, pattern name and count.  Usage: internal-stage.py <tree> [--files listfile]
 Prints DATESCAN hits=<n> files=<m> edf_bad=<k> and exits 0.
-Allowlist (exact literal only, no pattern widening): the campaign directory name 'ieeg-nemar-20261005' (our packaging text in
-nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (dep1024d restart, 24 Oct)."""
+Allowlist (exact literal only, no pattern widening): the campaign directory name 'nemar-conversion-20261005' (our packaging text in
+nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (internal-stage restart, 24 Oct)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/harness")
-from dep1024b_datescrub import PATS
+sys.path.insert(0, "<PATH_TO_DATA>")
+from date_scrub import PATS
 
 T = sys.argv[1].rstrip("/")
 files = None
@@ -52,7 +52,7 @@ for p in walk():
     if p.endswith(BIN_SKIP) or not is_text(p): continue
     ntext += 1
     t = open(p, "rb").read().decode("utf-8", "replace")
-    t = t.replace("ieeg-nemar-20261005", "ieeg-nemar-CAMPAIGN")
+    t = t.replace("nemar-conversion-20261005", "nemar-conversion-CAMPAIGN")
     # fNIRS lane (05 Nov): numeric TSV cells (onsets/durations like 58.20800931) are not dates; DOIs carry posting dates
     if p.endswith(".tsv"):
         t = "\n".join("\t".join("" if re.fullmatch(r"[-+]?\d+(\.\d+)?([eE][-+]?\d+)?", c.strip()) else c for c in l.split("\t")) for l in t.splitlines())

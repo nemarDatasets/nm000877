@@ -1,4 +1,4 @@
-This readme file was generated on 2024-09-20 by Dr. Megan Kelley.
+This readme file was generated on <DATE> by Dr. Megan Kelley.
 
 GENERAL INFORMATION
 
@@ -9,7 +9,7 @@ Name: Megan Kelley
 ORCID: 0000-0001-8612-5215
 Institution: Yale School of Medicine
 Address: 300 George Street, Suite 902, New Haven, CT, 06511, USA
-Email: [megan.kelley@yale.edu](mailto:megan.kelley@yale.edu)
+Email: [megan.kelley@yale.edu](<CONTACT>)
 
 Principal Investigator Information
 Name: Joy Hirsch
@@ -23,9 +23,9 @@ Name: J. Adam Noah
 ORCID: 0000-0001-9773-2790
 Institution: Yale School of Medicine
 Address: 300 George Street, Suite 902, New Haven, CT, 06511, USA
-Email: [adam.noah@yale.edu](mailto:adam.noah@yale.edu)
+Email: [adam.noah@yale.edu](<CONTACT>)
 
-Date of data collection: Approximate collection dates are  2022-01-01 through 2023-02-01.
+Date of data collection: Approximate collection dates are  <DATE> through <DATE>.
 
 Geographic location of data collection: 300 George Str, New Haven, CT, United States.
 

@@ -393,7 +393,7 @@ def build_rows(targets, measure_dir, gold, gold_map, decisions, cands, meta, m2s
 
 
 def describe(t, res, s, m2, g, cand, desc, pop, mt, dup, dups, cid):
-    """The descriptive columns requested on 2026-11-04 (licence, access, people, years, paper, ages, sex, setting, files)."""
+    """The descriptive columns requested on <DATE> (licence, access, people, years, paper, ages, sex, setting, files)."""
     dc = m2.get('datacite') or {}
     nat = m2.get('native') or {}
     oad = m2.get('openalex_dataset') or {}

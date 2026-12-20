@@ -41,7 +41,7 @@ try:
 except Exception:  # noqa: BLE001
     np = None
 
-CODE_TAG = 'oc-2026-11-04c'      # bump when inspectors change; --redo-kinds re-opens records written by older code
+CODE_TAG = 'oc-<DATE>c'      # bump when inspectors change; --redo-kinds re-opens records written by older code
 MAX_PER_GROUP = 6          # inspected files per extension group per record
 MAX_MEMBER_READ = 1_500_000_000   # archive members above this are listed, not opened
 MAX_MAT_FULL = 1_500_000_000      # load big MATLAB variables only below this file size

@@ -59,7 +59,7 @@ def anchors(text, base):
 
 def match_links(names, links):
     """Listed names -> landing hrefs. A nested name (sourcedata/README.md) must match its full relative path; matching by
-    base name alone gave it the root README's URL (NEMAR mirrors, debug 2026-11-04 N1). Names without a directory part
+    base name alone gave it the root README's URL (NEMAR mirrors, debug <DATE> N1). Names without a directory part
     keep the base-name/label match."""
     out = []
     for f in names:

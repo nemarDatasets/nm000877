@@ -1,30 +1,13 @@
-# sourcedata of this NEMAR copy
+# Source provenance
 
-## dryad_10.5061_dryad.rv15dv4j4/: selected provenance and metadata files from the source release
+## `dryad_10.5061_dryad.rv15dv4j4/`
 
-- Source: dryad dryad:10.5061/dryad.rv15dv4j4, DOI https://doi.org/10.5061/dryad.rv15dv4j4, URL https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4
-- Title (repository metadata): Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry
-- Retrieved: 2026-11-04T11:13:12Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 3 of 3 original files (2,258,203,092 of 2,258,203,092 bytes), same relative paths as released.
-- Checksums: dryad_10.5061_dryad.rv15dv4j4/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 3}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 5 files) are not part of the release and are not included.
+This directory retains selected provenance and metadata files from the public Dryad release at [10.5061/dryad.rv15dv4j4](https://doi.org/10.5061/dryad.rv15dv4j4). The source title is “Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry”. The source licence is CC0-1.0; see `LICENCE-source.txt`.
 
-## Privacy screen of the original files
+Tracked files are `EXCLUDED.tsv`, `FileExistTable.csv`, `MANIFEST.tsv`, and `README.md`. The manifest records included source-file paths, sizes, and checksums. No source archive is needed to interpret this repository; the converted BIDS-NIRS recordings are in the `sub-*/ses-*/nirs/` tree.
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: dryad_10.5061_dryad.rv15dv4j4/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
+The source privacy screen excluded no files. Retained source metadata may contain dates as published by the source; no such dates are used as recording dates in the BIDS sidecars.
 
 ## Paper
 
-- Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd)). Citation: Spatiotemporal processing of real faces is modified by visual sensing, NeuroImage 2025, https://doi.org/10.1016/j.neuroimage.2025.121219.
-
-## Omitted source files (2026-12-02)
-
-- Omitted redundant unscreened archive data.tgz from sourcedata/dryad_10.5061_dryad.rv15dv4j4/ (converted BIDS SNIRF files are included; original archive remains at https://doi.org/10.5061/dryad.rv15dv4j4).
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (2 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The associated paper is not included as a PDF because its licence does not permit redistribution. Cite the paper using DOI [10.1016/j.neuroimage.2025.121219](https://doi.org/10.1016/j.neuroimage.2025.121219).

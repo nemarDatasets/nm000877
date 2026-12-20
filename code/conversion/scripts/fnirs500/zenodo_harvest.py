@@ -143,9 +143,9 @@ def save():
 
 
 t0 = time.time()
-for nm, params in [] if 'terms' not in PARTS else [('oai_day_datetime', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '2025-06-02T00:00:00Z', 'until': '2025-06-02T23:59:59Z'}),
-                   ('oai_day_week', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '2025-06-01', 'until': '2025-06-08'}),
-                   ('oai_day_dataset_set', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'set': 'openaire_data', 'from': '2025-06-01', 'until': '2025-06-08'})]:
+for nm, params in [] if 'terms' not in PARTS else [('oai_day_datetime', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '<DATE_TIME>', 'until': '<DATE_TIME>'}),
+                   ('oai_day_week', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'from': '<DATE>', 'until': '<DATE>'}),
+                   ('oai_day_dataset_set', {'verb': 'ListIdentifiers', 'metadataPrefix': 'oai_dc', 'set': 'openaire_data', 'from': '<DATE>', 'until': '<DATE>'})]:
     d = http('https://zenodo.org/oai2d?' + urllib.parse.urlencode(params), interval=IV, cache=False)
     txt = d['text'] or ''
     m = re.search(r'completeListSize="(\d+)"', txt)
