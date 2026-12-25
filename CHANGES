@@ -1,4 +1,5 @@
 1.0.20	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed cluster paths, developer identities, emails, worker tags, and internal pipeline names from code and review/provenance documentation.
   - Rewrote README and sourcedata/README for whole-repository truth, including the 21 subjects, 41 sessions, 318 recordings, 268 channels per recording (134 HbO + 134 HbR pairs), 8.13008 Hz sampling rate, and tracked directory layout.
   - Normalized this changelog to tab-separated version/date headers and updated dataset_description.json Version to 1.0.20.

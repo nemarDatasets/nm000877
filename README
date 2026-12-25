@@ -1,5 +1,7 @@
 # Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR copy of the public fNIRS release at [Dryad](https://doi.org/10.5061/dryad.rv15dv4j4), converted to BIDS-NIRS 1.10 and SNIRF. The dataset is a derivative release: the recordings contain HbO and HbR concentration changes as provided by the source.
 
 ## At a glance
