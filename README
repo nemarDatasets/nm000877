@@ -59,3 +59,10 @@ Not converted, and available from Dryad: the total-haemoglobin columns, the EEG 
 - `code/`: conversion scripts, quality checks and review notes, described in `code/README`.
 - `derivatives/fnirs-montage/`: probe placement statements quoted from the source documentation.
 - `derivatives/neuralreport/`: automated signal quality report.
+
+
+## Quality-control and dataset notes
+
+- **Duplicate recording groups:** 35 duplicate-recording groups are documented in `CHANGES` from upstream source curation.
+- **Experimental protocol and conditions:** See the companion publication cited in `ReferencesAndLinks` for full stimulus and condition definitions.
+- **Hemoglobin scaling:** Converted SNIRF hemoglobin/amplitude signals retain upstream units; see `derivatives/neuralreport/` for automated signal-quality checks.

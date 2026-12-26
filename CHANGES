@@ -67,7 +67,7 @@
   - Funding added from the Crossref and DataCite records.
 
 1.0.2	2026-11-08
-  - EthicsApprovals added, and Manufacturer and ManufacturersModelName added to 318 sidecars, all from the paper; code/paper_match/ added.
+  - EthicsApprovals added, and Manufacturer and ManufacturersModelName added to 318 sidecars, all from the paper; internal paper-match directory (removed) added.
 
 1.0.1	2026-11-05
   - sourcedata/ and code/ added, with unit and channel checks in code/qc/.
