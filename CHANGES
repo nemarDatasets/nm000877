@@ -1,4 +1,8 @@
+1.0.22	2026-12-26
+  - CHANGES: the removal of sourcedata/ is now listed under 1.0.21 with its own date. It was listed under 1.0.20, which is dated earlier than the removal.
+
 1.0.21	2026-12-26
+  - sourcedata/ (original source files) removed on 2026-12-25. No recording, channel or event file changed.
   - README rewritten to match the files: channel types are NIRSCWHBO and NIRSCWHBR, sourcedata/ is no longer listed, and the paper is cited under its own title.
   - README: added a key for the session, acq and run labels, a statement of what was and was not converted, and the ethics statement quoted from the paper.
   - README: known issues now list the 35 pairs of identical recordings, the incomplete sessions, the unconfirmed signal unit and the missing optode positions.
@@ -8,7 +12,6 @@
   - CHANGES: entries for earlier versions shortened. References to other datasets removed from two script comments in code/pipeline/.
 
 1.0.20	2026-12-20
-  - Removed sourcedata/ (original source files, 2026-12-25). No recording, channel or event file changed.
   - Removed local paths, emails and internal names from code/ and review notes.
   - README rewritten and CHANGES headers normalized.
 
