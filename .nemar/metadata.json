@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "A BIDS-NIRS derivative of a public Dryad release containing fNIRS recordings from 21 adults who viewed the face of a real human partner or a robot partner through a switchable glass divider, across two visits. The data comprise oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during face viewing, with conditions varying epoch duration and flicker of the glass. The dataset supports investigation of spatiotemporal neural processing of real faces and its modulation by visual sensing.",
-  "methods_description": "Participants viewed a human or robot partner's face through a switchable glass divider over two counterbalanced visits. fNIRS was recorded with a Shimadzu LABNIRS at about 8.13 Hz with 134 channels each of HbO and HbR. Conditions varied face epoch length (3200, 1600, 800, 400 ms) with glass flicker. Optical density was converted to relative chromophore concentrations using the Beer-Lambert equation by the source authors.",
+  "description": "This dataset is a BIDS-NIRS conversion of fNIRS recordings of oxygenated and deoxygenated haemoglobin concentration changes from 21 adults viewing the face of a real human partner or a robot partner through a switchable glass divider. Recordings were acquired on two visits with a Shimadzu LABNIRS system across conditions that differed in flicker and epoch duration. It supports investigation of spatiotemporal neural processing of real faces as modulated by visual sensing.",
+  "methods_description": "Twenty-one adults viewed a human or robot partner's face through a switchable glass divider on two visits (counterbalanced). Conditions varied in epoch length (3200, 1600, 800, 400 ms) with or without flicker. fNIRS was recorded with a Shimadzu LABNIRS at about 8.13 Hz, with 134 channels per chromophore. Optical density was converted to relative HbO/HbR concentration changes using the Beer-Lambert equation by the source authors.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,19 +29,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "face perception"
-    },
-    {
-      "term": "social neuroscience"
-    },
-    {
-      "term": "hemoglobin"
+      "term": "face processing"
     },
     {
       "term": "visual sensing"
     },
     {
-      "term": "real faces"
+      "term": "social neuroscience"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -112,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8bd7893397a02e4e0ccba74a809c8db822eb7b8563f1c2987b42462f2727bb0e"
+  "source_hash": "632e1301b5b2cc574c7f652bc6a9eeade17fc670ffa120ae648fb4bd34f5b37b"
 }
