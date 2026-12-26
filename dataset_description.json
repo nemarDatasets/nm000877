@@ -31,7 +31,7 @@
     {
       "DOI": "10.5061/dryad.rv15dv4j4",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4j4",
-      "Version": "1"
+      "Version": "2"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121219).",
@@ -47,5 +47,5 @@
     "National Institute of Mental Health, R01MH107513",
     "National Institutes of Health"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

@@ -1,3 +1,11 @@
+1.0.21	2026-12-26
+  - README rewritten to match the files: channel types are NIRSCWHBO and NIRSCWHBR, sourcedata/ is no longer listed, and the paper is cited under its own title.
+  - README: added a key for the session, acq and run labels, a statement of what was and was not converted, and the ethics statement quoted from the paper.
+  - README: known issues now list the 35 pairs of identical recordings, the incomplete sessions, the unconfirmed signal unit and the missing optode positions.
+  - dataset_description.json: SourceDatasets Version corrected from 1 to 2, the version shown on the Dryad record.
+  - task-faceviewing_events.json: trigger code descriptions now follow the Dryad README.
+  - participants.json, code/README and derivatives/fnirs-montage/README.md: descriptions corrected. No recording changed.
+
 1.0.20	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed cluster paths, developer identities, emails, worker tags, and internal pipeline names from code and review/provenance documentation.

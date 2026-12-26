@@ -8,11 +8,11 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Trigger code as stored in the trigger column of the Dryad signal tables",
     "Levels": {
-      "2": "meaning not stated in the source",
-      "1088": "meaning not stated in the source",
-      "4160": "meaning not stated in the source"
+      "2": "The Dryad README says trigger values above 0 and below 3000 indicate the onset of the stimulus; this code is not defined individually. Occurs once per recording.",
+      "1088": "The Dryad README says trigger values above 0 and below 3000 indicate the onset of the stimulus; this code is not defined individually.",
+      "4160": "Above the stimulus-onset range (above 0 and below 3000) given in the Dryad README; not defined there."
     }
   },
   "value": {

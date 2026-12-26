@@ -20,3 +20,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 - Evidence rows: 4 ({'label:probe-region': 4}); distinct 10-05 names: Cz.
 - Not evidence (v25): 1 mention(s) of a 10-05 name listed only as an anatomical or digitizer landmark (landmarks, reference points, fiducials), not as an optode position: cz at sourcedata/dryad_10.5061_dryad.rv15dv4j4/README.md:118.
 - Explicitly numbered optodes: 0 sources, 0 detectors.
+
+## Source of the quotes
+
+The quoted file `sourcedata/dryad_10.5061_dryad.rv15dv4j4/README.md` is the README of the Dryad release (https://doi.org/10.5061/dryad.rv15dv4j4). It is not included in this copy.
