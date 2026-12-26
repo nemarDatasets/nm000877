@@ -16,13 +16,13 @@ NEMAR copy of the public fNIRS release at [Dryad](https://doi.org/10.5061/dryad.
 
 ## Source and citation
 
-Source repository: Dryad, DOI [10.5061/dryad.rv15dv4j4](https://doi.org/10.5061/dryad.rv15dv4j4). The source states CC0-1.0; see `sourcedata/LICENCE-source.txt`.
+Source repository: Dryad, DOI [10.5061/dryad.rv15dv4j4](https://doi.org/10.5061/dryad.rv15dv4j4). The source states CC0-1.0; see `upstream release metadata (sourcedata/ removed)`.
 
 Hirsch, Joy; Kelley, Megan; Tiede, Mark; Zhang, Xian; Noah, J. Adam. “Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry.” [NeuroImage](https://doi.org/10.1016/j.neuroimage.2025.121219), 2025.
 
 ## Conversion
 
-Signal tables were written to SNIRF 1.1. Hemoglobin columns became processed HbO/HbR channels; values were not filtered, resampled, cropped, or rescaled. Events were written to one `events.tsv` per recording where present. No optode positions are available in the converted recordings. The source-to-BIDS subject mapping is in `sourcedata/participant_labels.tsv`.
+Signal tables were written to SNIRF 1.1. Hemoglobin columns became processed HbO/HbR channels; values were not filtered, resampled, cropped, or rescaled. Events were written to one `events.tsv` per recording where present. No optode positions are available in the converted recordings. The source-to-BIDS subject mapping is in `upstream release metadata (sourcedata/ removed)`.
 
 ## Participants and ethics
 

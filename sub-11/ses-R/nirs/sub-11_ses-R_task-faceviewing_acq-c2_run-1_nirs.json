@@ -7,50 +7,6 @@
   "RecordingDuration": 168.023,
   "RecordingType": "continuous",
   "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
-  "FactsProvenance": {
-    "layout": {
-      "Value": "405 cols: col1 time s, col2 trigger, col3 all-zero (undocumented), cols 4-405 = 134 x (HbO, HbR, HbT) per README order",
-      "Confidence": "derived-from-data",
-      "Source": "R6/logs/fb-facts-fl-dryad2.log (R6/facts/fl/jobs/dryad_cols.py)",
-      "Quote": "all-zero cols (0-based): [2]; offset 3: median corr(O,R)=-0.65/-0.86/-0.61; offset 2 (README literal): corr(O,R)=+0.39/+0.15/+0.39",
-      "Note": "README places HbO ch1 at column 3; with that offset the HbO/HbR pairs correlate positively and the triplets do not close; shifted by one they anti-correlate as HbO/HbR do. HbT closure only approximate (median R2 0.79-0.85), so the shift is supported but not exact. Supporting convention: the Shimadzu text export starts with 'Time(sec) Task Mark Count' before the oxyHb/deoxyHb/totalHb triplets (https://mne.discourse.group/t/how-to-convert-data-in-txt-format-collected-from-shimadzu-near-infrared-equipment-into-rawnirx-format-that-can-be-processed-by-mne/8629), so a third all-zero bookkeeping column before the data is expected; the README's 'Column 3 = HbO ch1' skips it."
-    },
-    "channel_kinds": {
-      "Value": "per channel HbO, HbR, HbT (README order)",
-      "Confidence": "stated",
-      "Source": "Dryad README (data.tgz)",
-      "Quote": "Column 3 is the oxyhemoglobin concentration of ch1. Column 4 is the de-oxyhemoglo..."
-    },
-    "sampling_frequency": {
-      "Value": "from column 1 (time, s)",
-      "Confidence": "stated",
-      "Source": "README.md",
-      "Quote": "Column 1 is time in seconds. ... Data were collected with a 6msec sample time per channel."
-    },
-    "device": {
-      "Value": "Shimadzu LABNIRS",
-      "Confidence": "stated",
-      "Source": "README.md line 112",
-      "Quote": "fNIRS Data were collected via a multichannel continuous-wave system (LABNIRS, Shimadzu Corporation, Kyoto, Japan)"
-    },
-    "hb_unit": {
-      "Value": "mM*cm",
-      "Confidence": "software-convention",
-      "Source": "https://europepmc.org/article/PMC/PMC13183561",
-      "Quote": "(LABNIRS ...) changes in OxyHb and deoxy-Hb concentrations were calculated in arbitrary units (mM⋅cm) (Noah et al., 2015)",
-      "Note": "Noah et al. 2015 is the Hirsch lab (this release's lab, New Haven)"
-    },
-    "wavelengths": {
-      "Value": [
-        780,
-        805,
-        830
-      ],
-      "Confidence": "device-spec",
-      "Source": "Shimadzu brochure C297-E089C p.3: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf",
-      "Quote": "Shimadzu near-infrared optical brain-function imaging systems use three wavelengths - 780, 805, and 830 nm."
-    }
-  },
   "Manufacturer": "Shimadzu",
   "ManufacturersModelName": "LABNIRS",
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
