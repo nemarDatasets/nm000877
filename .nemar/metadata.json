@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 21 participants viewing real faces, examining spatiotemporal neural processing and its modulation by visual sensing. The release contains oxygenated and deoxygenated haemoglobin concentration changes from 134 channel pairs across 318 recordings. It is a BIDS-NIRS/SNIRF conversion of the public Dryad release.",
-  "methods_description": "fNIRS recordings were sampled at about 8.13 Hz during a face-viewing task. Raw optical density data were converted to relative chromophore concentration changes (HbO and HbR) with a Beer-Lambert equation by the depositors. The NEMAR copy converted the released values unchanged to SNIRF 1.1.",
+  "description": "This dataset is a BIDS-NIRS/SNIRF conversion of a public Dryad release of functional near-infrared spectroscopy (fNIRS) recordings from 21 participants viewing faces. It contains oxygenated and deoxygenated haemoglobin concentration changes across 134 channel pairs, sampled at about 8.13 Hz. The data support investigation of spatiotemporal neural processing of real faces and its modulation by visual sensing.",
+  "methods_description": "fNIRS recordings of a face-viewing task were acquired with 134 channel pairs at 8.13 Hz. Raw optical density data were converted to relative chromophore concentration changes (HbO and HbR) using the Beer-Lambert equation by the depositors. The values were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with events written per recording.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,19 +29,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "face perception"
-    },
-    {
-      "term": "real faces"
-    },
-    {
-      "term": "visual sensing"
+      "term": "face processing"
     },
     {
       "term": "hemoglobin"
     },
     {
+      "term": "visual sensing"
+    },
+    {
       "term": "social neuroscience"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -53,7 +53,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2025.121219",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000877",
@@ -101,7 +101,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.15 GB (572 files)"
+    "4.15 GB (571 files)"
   ],
   "formats": [
     ".html",
@@ -114,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2833b61ea98ae15ab9101ca03f0a268e0a9fc5933951b61e665a11adbd569889"
+  "source_hash": "5e7b36086e37c297ab82571cf209ed8050b1953d1c2f268bfe589e1f0e7afb28"
 }
