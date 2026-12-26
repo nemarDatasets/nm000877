@@ -1,5 +1,7 @@
 # code/ of this NEMAR deposit
 
+Local paths in conversion/ and pipeline/ were replaced by placeholders such as `<PATH_TO_DATA>`. These scripts are a record of the work and do not run as they are.
+
 - conversion/scripts/: the fnirs_bids converter at commit 8b032ad8cb, the commit that wrote this tree (GeneratedBy in dataset_description.json).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
 - conversion/run.sh: the command used for the conversion, kept as a record. It cannot be run from this copy alone: it needs the original Dryad files and the dataset config, and neither is included here.
