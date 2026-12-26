@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "A BIDS-NIRS derivative conversion of the fNIRS portion of a public Dryad release. It holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system from 21 adults. Participants viewed the face of a real human partner or a robot partner through a switchable glass divider, with different flicker and epoch-length conditions, across two visits.",
-  "methods_description": "Participants viewed a human or robot partner's face through a switchable glass divider on two separate visits, with counterbalanced visit order. Four epoch conditions were used: no flicker, and long, short and extra-short flickered epochs. fNIRS was recorded at about 8.13 Hz with a Shimadzu LABNIRS, giving 134 HbO and 134 HbR channels. Optical density was converted to chromophore concentration changes by the source authors using the Beer-Lambert equation.",
+  "description": "A BIDS-NIRS derivative of a public Dryad release containing fNIRS recordings from 21 adults who viewed the face of a real human partner or a robot partner through a switchable glass divider, across two visits. The data comprise oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system during face viewing, with conditions varying epoch duration and flicker of the glass. The dataset supports investigation of spatiotemporal neural processing of real faces and its modulation by visual sensing.",
+  "methods_description": "Participants viewed a human or robot partner's face through a switchable glass divider over two counterbalanced visits. fNIRS was recorded with a Shimadzu LABNIRS at about 8.13 Hz with 134 channels each of HbO and HbR. Conditions varied face epoch length (3200, 1600, 800, 400 ms) with glass flicker. Optical density was converted to relative chromophore concentrations using the Beer-Lambert equation by the source authors.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,16 +32,16 @@
       "term": "face perception"
     },
     {
-      "term": "social interaction"
+      "term": "social neuroscience"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "real faces"
+      "term": "visual sensing"
     },
     {
-      "term": "visual sensing"
+      "term": "real faces"
     }
   ],
   "related_identifiers": [
@@ -68,6 +68,12 @@
   ],
   "funding_references": [
     {
+      "funder_name": "National Institute of Mental Health, 1R01MH119430"
+    },
+    {
+      "funder_name": "National Institute of Mental Health, R01MH107513"
+    },
+    {
       "funder_name": "National Institutes of Health"
     },
     {
@@ -84,15 +90,7 @@
     },
     {
       "funder_name": "National Institute of Mental Health",
-      "award_number": "1R01MH119430"
-    },
-    {
-      "funder_name": "National Institute of Mental Health",
       "award_number": "R01MH111629"
-    },
-    {
-      "funder_name": "National Institute of Mental Health",
-      "award_number": "R01MH107513"
     }
   ],
   "resource_type_general": "Dataset",
@@ -114,5 +112,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7f5914c4a030361ec7b3adc4d44dd9000462b413090c2f8242f869184e6ee317"
+  "source_hash": "8bd7893397a02e4e0ccba74a809c8db822eb7b8563f1c2987b42462f2727bb0e"
 }
