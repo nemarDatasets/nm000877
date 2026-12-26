@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "This dataset is a BIDS-NIRS/SNIRF conversion of a public Dryad release of functional near-infrared spectroscopy (fNIRS) recordings from 21 participants viewing faces. It contains oxygenated and deoxygenated haemoglobin concentration changes across 134 channel pairs, sampled at about 8.13 Hz. The data support investigation of spatiotemporal neural processing of real faces and its modulation by visual sensing.",
-  "methods_description": "fNIRS recordings of a face-viewing task were acquired with 134 channel pairs at 8.13 Hz. Raw optical density data were converted to relative chromophore concentration changes (HbO and HbR) using the Beer-Lambert equation by the depositors. The values were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with events written per recording.",
+  "description": "A BIDS-NIRS derivative conversion of the fNIRS portion of a public Dryad release. It holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system from 21 adults. Participants viewed the face of a real human partner or a robot partner through a switchable glass divider, with different flicker and epoch-length conditions, across two visits.",
+  "methods_description": "Participants viewed a human or robot partner's face through a switchable glass divider on two separate visits, with counterbalanced visit order. Four epoch conditions were used: no flicker, and long, short and extra-short flickered epochs. fNIRS was recorded at about 8.13 Hz with a Shimadzu LABNIRS, giving 134 HbO and 134 HbR channels. Optical density was converted to chromophore concentration changes by the source authors using the Beer-Lambert equation.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,19 +29,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "face processing"
+      "term": "face perception"
+    },
+    {
+      "term": "social interaction"
     },
     {
       "term": "hemoglobin"
     },
     {
+      "term": "real faces"
+    },
+    {
       "term": "visual sensing"
-    },
-    {
-      "term": "social neuroscience"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -53,7 +53,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2025.121219",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000877",
@@ -114,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5e7b36086e37c297ab82571cf209ed8050b1953d1c2f268bfe589e1f0e7afb28"
+  "source_hash": "7f5914c4a030361ec7b3adc4d44dd9000462b413090c2f8242f869184e6ee317"
 }
