@@ -63,6 +63,6 @@ Not converted, and available from Dryad: the total-haemoglobin columns, the EEG 
 
 ## Quality-control and dataset notes
 
-- **Duplicate recording groups:** 35 duplicate-recording groups are documented in `CHANGES` from upstream source curation.
+- **Duplicate recording groups:** the 35 pairs are listed in `code/identical_recordings.tsv`.
 - **Experimental protocol and conditions:** See the companion publication cited in `ReferencesAndLinks` for full stimulus and condition definitions.
 - **Hemoglobin scaling:** Converted SNIRF hemoglobin/amplitude signals retain upstream units; see `derivatives/neuralreport/` for automated signal-quality checks.

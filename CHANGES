@@ -1,5 +1,6 @@
 1.0.22	2026-12-26
   - CHANGES: the removal of sourcedata/ is now listed under 1.0.21 with its own date. It was listed under 1.0.20, which is dated earlier than the removal.
+  - README: the quality control section names the right file for the 35 pairs of identical recordings (2026-12-28).
 
 1.0.21	2026-12-26
   - sourcedata/ (original source files) removed on 2026-12-25. No recording, channel or event file changed.
