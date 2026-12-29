@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal processing of real faces is supported by dissociable visual-sensing-modulated neural circuitry",
-  "description": "A BIDS-NIRS conversion of the fNIRS portion of a public Dryad release. It holds HbO and HbR concentration changes recorded with a Shimadzu LABNIRS system from 21 adults who viewed the face of a real human partner or a robot partner through a switchable glass divider. Conditions varied the epoch duration and flicker of the glass, across two visits per participant. Known issues: some sessions are incomplete (sub-02 ses-R has 1 recording, sub-19 ses-R has 5, and sub-09 has no ses-H), and 35 pairs of SNIRF files hold identical signal arrays (duplicated recordings), so members of a pair should not be treated as independent data.",
-  "methods_description": "Participants viewed a human or robot partner's face through a switchable glass divider over two counterbalanced visits. Face epochs lasted 3200, 1600, 800 or 400 ms and were separated by 200 ms with the glass opaque. fNIRS was recorded at about 8.13 Hz with 134 channels per chromophore. Optical density was converted to HbO and HbR concentration changes with the Beer-Lambert equation by the source authors.",
+  "description": "This dataset is a BIDS-NIRS conversion of the fNIRS portion of a public Dryad release. It contains oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system from 21 adults. Participants viewed the face of a real human partner or a robot partner through a switchable glass divider, across conditions that varied epoch length and flicker. The data support investigation of visual-sensing-modulated neural circuitry in real face processing.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS at 8.13 Hz with 134 HbO and 134 HbR channels per recording. Participants completed two visits, one with a human partner and one with a robot partner, viewing the partner's face through a switchable glass divider. Epochs of 3200, 1600, 800 or 400 ms were separated by 200 ms of opaque glass. The depositors converted raw optical density to chromophore concentration changes using the Beer-Lambert equation.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,18 +32,16 @@
       "term": "face perception"
     },
     {
-      "term": "visual sensing"
+      "term": "hemoglobin"
     },
     {
       "term": "social neuroscience"
     },
     {
-      "term": "hemoglobin"
+      "term": "real faces"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "visual sensing"
     }
   ],
   "related_identifiers": [
@@ -55,7 +53,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2025.121219",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000877",
@@ -103,7 +101,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.13 GB (287 files)"
+    "1.02 GB (285 files)"
   ],
   "formats": [
     ".html",
@@ -116,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2e350f923db7514546b29ae655ba6fd5029e4f517af2a6aeace46ed1a72ac70d"
+  "source_hash": "782671ef210a2f513f90f65cb8ac8be3380c103286d95702db494549a13ce520"
 }
